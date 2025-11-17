@@ -43,7 +43,7 @@ This is a **learning project** that showcases multimodal capabilities (audio, vi
 ### 1. Clone Repo
 
 ```bash
-git clone https://github.com/shivakumarsouta/MediVoiceBOT
+git clone https://github.com/vardhanemmadi/MediVoiceBOT
 cd MediVoiceBOT
 ```
 
