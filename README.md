@@ -138,5 +138,8 @@ Feel free to reach out for collaboration or questions:
 * LinkedIn: [Shiva Kumar Souta](https://www.linkedin.com/in/shivakumarsouta/)
 * Portfolio: [My portfolio site](https://shivakumarsouta-portfolio.vercel.app/)
 ---
+*GitHub: [Vardhan Emmadi](https://github.com/vardhanemmadi)
+* Email: [vardhanemmadi@gmail.com](mailto:vardhanemmadi@gmail.com)
+* LinkedIn: [Vardhan Emmadi](https://www.linkedin.com/in/vardhanemmadi/)
 
 
